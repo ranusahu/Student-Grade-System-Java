@@ -15,5 +15,3 @@ This is a simple Java console-based application to manage student grades.
 
 ## Internship
 This project is part of the KODBUD Java Programming Internship.
-# Student-Grade-System-Java
-A Java console-based student grade management system built as part of KODBUD internship tasks.
